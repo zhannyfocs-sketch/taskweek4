@@ -15,8 +15,7 @@ public class VideoLecture extends ContentItem {
     }
     @Override
     public double getLicenseCost(int currentYear) {
-        int age = getAge(currentYear);
-        int ageFactor = (age <=2) ? 5:2;
+        int ageFactor = (getAge(currentYear) <=2) ? 5:2;
         return 0.05 * durationMinutes + ageFactor;
     }
     @Override

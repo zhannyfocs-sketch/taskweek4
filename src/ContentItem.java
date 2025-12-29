@@ -1,6 +1,6 @@
 public abstract class ContentItem {
     protected int id;
-    protected static int idGen;
+    protected static int idGen = 1;
     protected String title;
     protected int year;
     protected int durationMinutes;
@@ -49,7 +49,9 @@ public abstract class ContentItem {
     public int getAge(int currentYear) {
         return currentYear - year;
     }
+
     public abstract double getLicenseCost(int currentYear);
+
     @Override
     public String toString() {
         return id + " " + title + " " + year + " " + durationMinutes;
