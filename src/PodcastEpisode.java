@@ -1,6 +1,6 @@
 public class PodcastEpisode extends ContentItem{
     private String hostname;
-    public PodcastEpisode(String title, int year, int durationMinutes){
+    public PodcastEpisode(String title, int year, int durationMinutes, String hostname) {
         super(title, year, durationMinutes);
         setHostname(hostname);
     }
